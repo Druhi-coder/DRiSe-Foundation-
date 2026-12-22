@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://drise-foundation.vercel.app/sitemap.xml
