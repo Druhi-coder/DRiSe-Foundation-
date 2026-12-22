@@ -133,7 +133,7 @@ img {
   text-align: center;
   color: var(--white);
   background: linear-gradient(rgba(12, 24, 17, 0.28), rgba(12, 24, 17, 0.38)),
-              url('assets/drise-writing-board.jpg') center 60% / cover no-repeat;
+              url('assets/drise-writing-board.jpg') center 80% / cover no-repeat;
   padding: 4rem 0;
 }
 
